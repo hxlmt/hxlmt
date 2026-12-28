@@ -1,8 +1,8 @@
 # Hi, I'm Soo Hui Xin 👋
 
-**Final-year Diploma in Computer Science student at TAR UMT.**
+**CS student at TAR UMT | Desktop, web & Android projects | Exploring databases and AI/GenAI**
 
-I'm interested in software development, databases, and AI/GenAI. Through coursework and group projects, I've worked with C++, Python, Java, and Kotlin, and explored web and Android development. I'm looking for opportunities to gain practical industry experience and keep improving my development skills.
+I'm interested in software development, databases, and AI/GenAI. I use GitHub to share coursework, team projects, and experiments across desktop, web, and Android development. I enjoy building applications around everyday workflows and improving them through testing and documentation.
 
 [Email](mailto:soohx1026@gmail.com) · [LinkedIn](https://www.linkedin.com/in/soo-hui-xin/)
 
